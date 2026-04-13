@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>652488492256-u7e0ae2rpdjo38f3tbth3mhc03qv4jna.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.652488492256-u7e0ae2rpdjo38f3tbth3mhc03qv4jna</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>652488492256-29hk2votfl0pqk8asbhf611c6sv385ta.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyDdCspiBiOYNbILRSwxiJBNbA1iblmvKms</string>
+	<key>GCM_SENDER_ID</key>
+	<string>652488492256</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.nehodating.app</string>
+	<key>PROJECT_ID</key>
+	<string>neho-dating</string>
+	<key>STORAGE_BUCKET</key>
+	<string>neho-dating.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:652488492256:ios:0a9393ffdae61d7960bc85</string>
+</dict>
+</plist>

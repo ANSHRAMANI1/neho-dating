@@ -1,0 +1,165 @@
+name: neho_app
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  app_links: ^6.4.1
+  audio_waveforms: ^2.0.1
+  cached_network_image: ^3.4.1
+  connectivity_plus: ^7.0.0
+  cupertino_icons: ^1.0.8
+  device_info_plus: ^12.3.0
+  dio: ^5.9.0
+  dotted_border: ^3.1.0
+  file_picker: ^10.3.8
+  firebase_core: ^4.3.0
+  firebase_messaging: ^16.1.0
+  flutter_cache_manager: ^3.4.1
+  flutter_glass_morphism: ^1.0.2
+  flutter_slidable: ^4.0.3
+  flutter_svg: ^2.2.3
+  geocoding: ^4.0.0
+  geolocator: ^14.0.2
+  get: ^4.7.3
+  glass_kit: ^4.0.2
+  google_places_autocomplete_text_field: ^3.0.0
+  intl: ^0.20.2
+  image_cropper: ^11.0.0
+  image_picker: ^1.2.1
+  just_audio: ^0.10.5
+  mobile_scanner: ^7.1.4
+  otp_pin_field: ^1.4.1
+  package_info_plus: ^8.0.0
+  path_provider: ^2.1.5
+  permission_handler: ^12.0.1
+  record: ^6.1.2
+  share_plus: ^12.0.1
+  shared_preferences: ^2.5.4
+  shimmer: ^3.0.0
+  toastification: ^3.0.3
+  url_launcher: ^6.3.2
+  intro: ^1.2.4
+  web_socket_channel: ^3.0.3
+  http: ^1.6.0
+  gal: ^2.3.2
+  video_player: ^2.10.1
+  agora_rtc_engine: ^6.5.3
+  agora_rtm: ^2.2.0
+  flutter_ringtone_player: ^4.0.0+4
+  uuid: ^4.5.2
+  crypto: ^3.0.7
+  video_thumbnail: ^0.5.6
+  video_compress: ^3.1.4
+  awesome_notifications: ^0.10.1
+  purchases_flutter: ^8.11.0
+  flutter_dotenv: ^5.2.1
+  google_sign_in: ^6.2.1
+  firebase_auth: ^6.1.3
+  sign_in_with_apple: ^6.1.3
+  chewie: ^1.7.5
+  camera:
+  http_parser:
+  firebase_app_installations: ^0.4.0+6
+
+
+
+
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  fonts:
+    - family: archivoBlack
+      fonts:
+        - asset: fonts/archivo_black.ttf
+
+    - family: archivoBlackItalic
+      fonts:
+        - asset: fonts/archivo_black_italic.ttf
+
+    - family: archivoBold
+      fonts:
+        - asset: fonts/archivo_bold.ttf
+
+    - family: archivoBoldItalic
+      fonts:
+        - asset: fonts/archivo_bold_italic.ttf
+
+    - family: archivoSemiBold
+      fonts:
+        - asset: fonts/archivo_semi_bold.ttf
+
+    - family: archivoSemiBoldItalic
+      fonts:
+        - asset: fonts/archivo_semi_bold_italic.ttf
+
+    - family: archivoExtraBold
+      fonts:
+        - asset: fonts/archivo_extra_bold.ttf
+
+    - family: archivoExtraBoldItalic
+      fonts:
+        - asset: fonts/archivo_extra_bold_italic.ttf
+
+    - family: archivoExtraLight
+      fonts:
+        - asset: fonts/archivo_extra_light.ttf
+
+    - family: archivoExtraLightItalic
+      fonts:
+        - asset: fonts/archivo_extra_light_italic.ttf
+
+    - family: archivoLight
+      fonts:
+        - asset: fonts/archivo_light.ttf
+
+    - family: archivoLightItalic
+      fonts:
+        - asset: fonts/archivo_light_italic.ttf
+
+    - family: archivoThin
+      fonts:
+        - asset: fonts/archivo_thin.ttf
+
+    - family: archivoThinItalic
+      fonts:
+        - asset: fonts/archivo_thin_italic.ttf
+
+    - family: archivoMedium
+      fonts:
+        - asset: fonts/archivo_medium.ttf
+
+    - family: archivoMediumItalic
+      fonts:
+        - asset: fonts/archivo_medium_italic.ttf
+
+    - family: archivoItalic
+      fonts:
+        - asset: fonts/archivo_italic.ttf
+
+    - family: archivoRegular
+      fonts:
+        - asset: fonts/archivo_regular.ttf
+
+
+  assets:
+    - .env
+    - assets/images/
+    - assets/svgs/
+    - assets/jsons/

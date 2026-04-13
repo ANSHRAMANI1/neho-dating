@@ -1,0 +1,60 @@
+{
+  "notification_list": [
+    {
+      "title": "Request accept !",
+      "desc": "John Doe has accepted your request !",
+      "type": "request_accept",
+      "date": "2026-01-12T10:30:00.000000",
+      "read": false
+    },
+    {
+      "title": "Payment Confirmation",
+      "desc": "Premium Plan has successfully purchased.",
+      "type": "purchase_confirm",
+      "date": "2026-01-12T06:44:35.359000",
+      "read": false
+    },
+    {
+      "title": "Super Swipe Purchased",
+      "desc": "10 Super Swipe has successfully purchased.",
+      "type": "swipe_purchase_confirm",
+      "date": "2026-01-11T15:20:00.000000",
+      "read": true
+    },
+    {
+      "title": "Super Swipe Purchased",
+      "desc": "20 Super Swipe has successfully purchased.",
+      "type": "swipe_purchase_confirm",
+      "date": "2026-01-11T09:10:00.000000",
+      "read": true
+    },
+    {
+      "title": "Payment Confirmation",
+      "desc": "Premium Plan has successfully purchased.",
+      "type": "purchase_confirm",
+      "date": "2026-01-08T12:00:00.000000",
+      "read": true
+    },
+    {
+      "title": "Request accept !",
+      "desc": "John Doe has accepted your request !",
+      "type": "request_accept",
+      "date": "2025-12-25T11:00:00.000000",
+      "read": true
+    },
+    {
+      "title": "Request decline !",
+      "desc": "John Doe has declined your request !",
+      "type": "request_decline",
+      "date": "2025-12-15T14:30:00.000000",
+      "read": true
+    },
+    {
+      "title": "Request decline !",
+      "desc": "John Doe has declined your request !",
+      "type": "request_decline",
+      "date": "2025-11-20T10:00:00.000000",
+      "read": true
+    }
+  ]
+}

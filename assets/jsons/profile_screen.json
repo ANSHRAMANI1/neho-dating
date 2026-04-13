@@ -1,0 +1,52 @@
+{
+  "profileImage": "https://t4.ftcdn.net/jpg/11/66/06/77/360_F_1166067709_2SooAuPWXp20XkGev7oOT7nuK1VThCsN.jpg",
+  "userName": "Maxi",
+  "profileCompleted": 0.52,
+  "planStatus": "Free plan",
+  "boostCount": 12,
+  "streakCount": 20,
+  "longStreak": 12,
+  "plans": [
+    {
+      "planName": "Premium",
+      "planDes": "See who’s liked you and start chatting right away.",
+      "monthlyPrice": "6.66",
+      "customPrice": "8.66",
+      "features": [
+        "Full 8-Dimension Compatibility Insights",
+        "Unlimited Swipes & Messages",
+        "Get 5 Cosmic Booters",
+        "Profile Boost (1x/week)",
+        "2 Compliments a week",
+        "Destined Match of the Week",
+        "Advanced Filter Controls",
+        "AI Powered Compatibility",
+        "Special Badges"
+      ]
+    },
+    {
+      "planName": "stander",  "planDes": "See who’s liked you and start chatting right away.",
+      "monthlyPrice": "2.66",
+      "customPrice": "4.66",
+      "features": [
+        "Full 8-Dimension Compatibility Insights",
+        "Unlimited Swipes & Messages",
+        "Get 5 Cosmic Booters",
+        "Profile Boost (1x/week)",
+        "2 Compliments a week",
+        "Special Badges"
+      ]
+    },
+    {
+      "planName": "basic",  "planDes": "See who’s liked you and start chatting right away.",
+      "monthlyPrice": "1.66",
+      "customPrice": "3.66",
+      "features": [
+        "Full 8-Dimension Compatibility Insights",
+        "Unlimited Swipes & Messages",
+        "Get 5 Cosmic Booters",
+        "Special Badges"
+      ]
+    }
+  ]
+}
